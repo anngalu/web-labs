@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Книжный интернет-магазин — Главная</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f7ead7;
+            margin: 0;
+            padding: 20px;
+            color: #4a453e;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 20px;
+            border-bottom: 1px solid #d8c8b4;
+            gap: 10px;
+        }
+        .nav-group {
+            display: flex;
+            gap: 15px;
+        }
+        .box-btn {
+            background-color: #fbf7f0;
+            border: 1px solid #e6dccf;
+            padding: 15px 25px;
+            text-decoration: none;
+            color: #4a453e;
+            font-size: 16px;
+            cursor: pointer;
+            display: inline-block;
+        }
+        .box-btn:hover {
+            background-color: #efe5d5;
+        }
+        .search-section {
+            margin: 30px auto;
+            display: flex;
+            justify-content: center;
+        }
+        .search-form {
+            display: flex;
+            width: 60%;
+        }
+        .search-input {
+            flex: 1;
+            padding: 12px 15px;
+            border: 1px solid #e6dccf;
+            background-color: #ffffff;
+            font-size: 16px;
+            outline: none;
+        }
+        .search-submit {
+            padding: 12px 20px;
+            border: 1px solid #e6dccf;
+            border-left: none;
+            background-color: #fbf7f0;
+            cursor: pointer;
+            font-size: 16px;
+        }
+        .search-submit:hover {
+            background-color: #efe5d5;
+        }
+        main {
+            background-color: #fbf7f0;
+            min-height: 350px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            margin-bottom: 30px;
+            border: 1px solid #e6dccf;
+            padding: 20px;
+            text-align: center;
+        }
+        footer {
+            padding-top: 20px;
+            border-top: 1px solid #d8c8b4;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <div class="nav-group">
+            <div class="box-btn" style="cursor: default;">Логотип</div>
+            <div class="box-btn" style="cursor: default;">Книжный мир</div>
+            <a href="#" class="box-btn" onclick="showUnavailable('Категории/жанры'); return false;">Категории/жанры</a>
+        </div>
+        <div class="nav-group">
+            <a href="#" class="box-btn" onclick="showUnavailable('Корзина'); return false;">Корзина</a>
+            <a href="#" class="box-btn" onclick="showUnavailable('Личный кабинет'); return false;">Личный кабинет</a>
+        </div>
+    </header>
+
+    <section class="search-section">
+        <form class="search-form" onsubmit="alert('Функция поиска на данный момент недоступна!'); return false;">
+            <input type="text" class="search-input" placeholder="Поиск книг по названию или автору...">
+            <input type="submit" class="search-submit" value="Найти">
+        </form>
+    </section>
+
+    <main>
+        <h2>Основное содержимое</h2>
+        <p>Добро пожаловать в книжный интернет-магазин! Выберите нужный раздел в меню или воспользуйтесь поиском.</p>
+    </main>
+
+    <footer>
+        <a href="#" class="box-btn" onclick="showUnavailable('Контакты и доставка'); return false;">Контакты и доставка</a>
+    </footer>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
